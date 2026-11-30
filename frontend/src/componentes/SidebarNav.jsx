@@ -44,13 +44,7 @@ export default function SidebarNav({ activePage, activeForm, onNavigate, isOpen,
       {isOpen && <button type="button" className="sidebar-scrim" aria-label="Cerrar menú" onClick={onClose} />}
       <aside className={`app-sidebar${isOpen ? ' is-open' : ''}`} aria-label="Menú lateral">
         <div className="sidebar-brand">
-          <span className="sidebar-logo-box">
-            <img src={logoImg} alt="Talca" className="sidebar-logo" />
-          </span>
-          <div className="sidebar-brand-text">
-            <strong>Laboratorio de Calidad</strong>
-            <span>Control de Procesos</span>
-          </div>
+          <img src={logoImg} alt="Talca" className="sidebar-logo" />
           <button type="button" className="sidebar-close" aria-label="Cerrar menú" onClick={onClose}>
             <X size={20} aria-hidden="true" />
           </button>
